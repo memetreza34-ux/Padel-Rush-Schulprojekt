@@ -1,7 +1,7 @@
 # Präsentation – PADEL RUSH BERLIN (inhaltlich vollständig)
 
 **Stand:** 10. November 2026 · **Projekt:** rein fiktives Schul-Businessprojekt · **Vortragende:** vier Personen.  
-**Status:** **Alle 21 Folien inhaltlich ausformuliert**, einschließlich sichtbarer Folieninhalte, wortgetreuer Sprechertexte, Übergänge und Quellen. **Keine PowerPoint-Datei erzeugt:** Gestaltung, reale Schülernamen, Bilddateien und Probedurchlauf erfolgen erst im nächsten Arbeitsschritt.
+**Schulvortrag:** [PowerPoint mit 21 Folien](Padel-Rush-Berlin.pptx) und [vier ausformulierte Sprechtexte als Word-Datei](Padel-Rush-Berlin-Sprechtexte.docx). Die Texte sind auf etwa **3–5 Minuten je Person** ausgelegt und stehen auch in den Foliennotizen. Die ursprünglichen Manuskripte unten bilden die Langfassung.
 
 ## So benutzt ihr diesen Ordner
 
@@ -16,7 +16,7 @@
 | [Lehrerfragen und Abnahmecheck](06-fragen-und-qualitaetssicherung.md) | Antworten auf schwierige Rückfragen und letzte Qualitätskontrolle |
 | [Finanzanlage](../docs/15-finanzanlage-fuer-praesentation.md) | 340.000 € Modellbedarf, Anlauf, Annuität, 12 Monate, Szenarien, Break-even |
 
-## Zeit- und Ablaufplan
+## Zeit- und Ablaufplan der Langfassung
 
 Die Vortragszeiten sind **Richtwerte**, keine bereits gemessenen Ergebnisse. Mit ruhigem Sprechen, Visualwechseln und kurzen Zwischenpausen sind **ca. 20–25 Minuten** beabsichtigt. Einmaliges lautes Proben ist notwendig.
 
@@ -64,11 +64,10 @@ Die Vortragszeiten sind **Richtwerte**, keine bereits gemessenen Ergebnisse. Mit
 **Ergebnis:** vereinfachte **+1.374 €/Monat** nach budgetierten Auszahlungen, **kein echter Buchgewinn**.  
 **Risiken:** BVG/Denkmal, Finanzpuffer, Personalarbeit ohne eigene Gründergehälter, Konkurrenz.
 
-## Reihenfolge für die spätere Umsetzung
-1. **Sprechertexte** lesen, Fremdwörter/Zahlen üben, echte Vornamen einsetzen.
-2. Die vier vorhandenen Bilder **als Originale** ins Repository übernehmen, Rechte/Quellen klären; derzeit liegen nur die vom Nutzer bereitgestellten Chatbilder vor.
-3. Erst danach die 21 PowerPoint-Folien gestalten: kurz, bildstark, sauber, Quelle/Annahme auf Zahlenfolien.
-4. Einen vollständigen 20–25-minütigen Probelauf aufnehmen und schwere oder zu lange Stellen kürzen.
-5. Abschließende Präsentation/Unterrichtsfragen anhand des [Fragenkatalogs](06-fragen-und-qualitaetssicherung.md) prüfen.
+## Vorbereitung für den Schulvortrag
+
+1. Die vier Sprecherrollen anhand des Word-Manuskripts verteilen.
+2. Folienwechsel und Übergaben einmal gemeinsam mit Stoppuhr proben.
+3. Den Fragenkatalog zur Vorbereitung auf Rückfragen nutzen.
 
 **Nicht benötigt:** Echte Genehmigungen, Standort-/Vermieteranfragen, Kundendatensammlung oder reale Ausgaben. Alle entsprechenden Sachverhalte sind nur Elemente einer **hypothetischen Business-Risikoanalyse**.

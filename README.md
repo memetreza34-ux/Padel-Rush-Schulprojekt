@@ -24,7 +24,8 @@ PADEL RUSH ist die Idee für einen modernen Padel- und Freizeitclub in Berlin: C
 | Freiwillige Nachfrage-Umfrage (noch nicht durchgeführt) | [Fragebogen](templates/nachfrage-umfrage.md) |
 | **Neuer Finanzplan: 340.000 € inkl. 50.000 € Reserve, Jahresanlauf** | **[Finanzplanung](docs/05-finanzen.md)** |
 | Vollständige Finanzanlage, Szenarien und Break-even | [Rechenteil](docs/15-finanzanlage-fuer-praesentation.md) |
-| **Vollständiges Vortragsskript 21 Folien (1:1 sprechen)** | **[Gesamtes Manuskript](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md)** |
+| **PowerPoint und Sprechtexte für den Schulvortrag** | **[PowerPoint](presentation/Padel-Rush-Berlin.pptx)** · **[Sprechtexte für vier Personen](presentation/Padel-Rush-Berlin-Sprechtexte.docx)** |
+| Ausführliches Vortragsmanuskript | [Langfassung](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) |
 | **Vier einzelne Sprecher-Skripte und Folienübersicht** | [Vortragsordner](presentation/00-gesamtuebersicht.md) |
 | **Quellen je Folie, Lehrerfragen, Medien und Faktencheck** | [Quellenregister](presentation/05-quellen-und-folienmaterial.md) · [Fragen](presentation/06-fragen-und-qualitaetssicherung.md) |
 | Gliederung mit 21 Folien | [Präsentationsplanung](docs/06-praesentation.md) |
@@ -50,7 +51,7 @@ Die Gründung und die Umnutzung des Betriebshofs sind **hypothetisch**. Wir erst
 
 ## Inhaltliche Fertigstellung der Präsentation
 
-**Alle 21 Folien und sämtliche Sprechertexte sind ausgearbeitet** und als [zusammenhängendes Vortragsmanuskript](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) gespeichert. **Noch nicht erstellt:** PowerPoint-Datei, endgültige Bildintegration, tatsächliche 20–25-Minuten-Sprechprobe. Nach nächster Rückmeldung folgt die PowerPoint-Gestaltung im vorhandenen PR-BERLIN-Branding.
+Die [PowerPoint](presentation/Padel-Rush-Berlin.pptx) enthält **21 Folien** mit Quellen und vollständigen Sprechtexten in den Foliennotizen. Das [Word-Manuskript](presentation/Padel-Rush-Berlin-Sprechtexte.docx) gliedert den Vortrag für vier Personen mit rund **3–5 Minuten Redezeit pro Person**. Die Titelfolie zeigt eine KI-Visualisierung einer fiktiven Halle. Die [Langfassung](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) enthält weitere Projektdetails.
 
 ## Arbeitsregeln
 
