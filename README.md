@@ -52,7 +52,7 @@ Die Gründung und die Umnutzung des Betriebshofs sind **hypothetisch**. Wir erst
 
 ## Präsentation für die Berufsschule
 
-Die [Berufsschulfassung](presentation/berufsschule/README.md) enthält 21 Vortragsfolien und vier Reservefolien. Vier Elektroniker-Azubis übernehmen jeweils fünf Sprechfolien. Die PowerPoint enthält die Sprechertexte als Notizen. Im Fachteil werden Courtbeleuchtung, Steuerung, Energiebedarf und Erstprüfung mit dem Geschäftsmodell verknüpft.
+Die [Berufsschulfassung](presentation/berufsschule/README.md) enthält 23 Vortragsfolien und vier Reservefolien. Vier Elektroniker-Azubis übernehmen jeweils fünf Folien im Hauptteil. Die PowerPoint enthält die Sprechertexte als Notizen. Im Fachteil werden Courtbeleuchtung, Steuerung, Energiebedarf und Erstprüfung mit dem Geschäftsmodell verknüpft.
 
 Das [ursprüngliche Vortragsmanuskript](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) dokumentiert die Vorarbeit. Für den aktuellen Folienablauf gilt der [Vortragsleitfaden der Berufsschulfassung](presentation/berufsschule/VORTRAGSLEITFADEN.md).
 
