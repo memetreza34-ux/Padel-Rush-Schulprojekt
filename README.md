@@ -51,7 +51,7 @@ Die Gründung und die Umnutzung des Betriebshofs sind **hypothetisch**. Wir erst
 
 ## Inhaltliche Fertigstellung der Präsentation
 
-Die [PowerPoint](presentation/Padel-Rush-Berlin.pptx) enthält **25 Vortragsfolien und sechs Anhangsfolien**. Die Gliederung steht am Anfang. Die Vortragsfolien zeigen die wichtigsten Rechenwege vom Kurspreis bis zur Monatsrechnung. Der Anhang ergänzt die Detailkalkulationen zu Investition, Fixkosten, Angeboten, Szenarien, Auslastungsgrenze und Startjahr. Quellen und Sprechtexte stehen in den Foliennotizen. Das [Word-Manuskript](presentation/Padel-Rush-Berlin-Sprechtexte.docx) gliedert den Vortrag für vier Personen mit rund **3–5 Minuten Redezeit pro Person**. Fünf KI-Motive illustrieren Sport und Hallenkonzept. Die Präsentation schließt mit Vor- und Nachteilen, den offenen Prüfpunkten und einem Fazit. Die [Langfassung](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) enthält weitere Projektdetails.
+Die [PowerPoint](presentation/Padel-Rush-Berlin.pptx) enthält **16 Vortragsfolien und vier Reservefolien für Rückfragen**. Der Business-Pitch führt von Idee und Markt über Halle, Angebot und Betrieb zur Finanzierung und zum Fazit. Kurze Stichpunkte, fünf gekennzeichnete KI-Motive, eine Hallenskizze und Diagramme begleiten den Vortrag. Das [Word-Manuskript](presentation/Padel-Rush-Berlin-Sprechtexte.docx) enthält für jede der vier Personen eine Seite mit ausformuliertem Text und einem Zeitrahmen von etwa **3–4 Minuten je Person**. Rechenbeispiele und Szenarien stehen im Anhang. Weitere Details finden sich in der [Langfassung](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) und im [Fragenkatalog](presentation/06-fragen-und-qualitaetssicherung.md).
 
 ## Arbeitsregeln
 

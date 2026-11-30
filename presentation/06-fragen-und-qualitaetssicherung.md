@@ -1,6 +1,6 @@
 # Lehrerfragen, fachliche Antworten und Abnahmecheck
 
-**Stand 10.11.2026 · Präsentationsfertiges Fachmaterial ohne PowerPoint-Gestaltung.**
+**Stand 10.11.2026 · Fachmaterial zum Schulprojekt. Aktueller Vortrag: [PowerPoint](Padel-Rush-Berlin.pptx) und [Sprechtexte](Padel-Rush-Berlin-Sprechtexte.docx).**
 
 ## A. Schwierige Fragen – klare Antworten zum Üben
 
@@ -55,7 +55,7 @@ Zuerst einen tatsächlich verfügbaren und geeigneten Standort und verlässliche
 **17. Wie geht es nach dem ersten Jahr weiter?**  
 Zuerst wiederkehrende Kunden und Auslastung stabilisieren, dann Gebühren, Personaleinsatz und Kostenstruktur überprüfen. Ein zusätzlicher Outdoor-Court wäre nur bei Nachfrage, Fläche und separatem Finanzbudget sinnvoll. **Keine realen Expansionszusagen.**
 
-## B. Qualitätscheck vor PowerPoint
+## B. Checkliste des ursprünglichen 21-Folien-Entwurfs
 
 - [ ] **21 Folien, in exakt der festgelegten Reihenfolge** und verteilt auf 4 Sprecher.
 - [ ] Jeder Sprecher hat ein **vollständiges Wort-für-Wort-Manuskript**, keine Stichwortrede als Ersatz.
@@ -80,8 +80,6 @@ Zuerst wiederkehrende Kunden und Auslastung stabilisieren, dann Gebühren, Perso
 
 ## C. Abnahme-Status
 
-**Inhaltlich vorbereitet:** 21 Folien, 4 ausformulierte Manuskripte, nachvollziehbare Modelle, Quellen- und Medienregister, Q&A.
-
-**Noch nicht erledigt:** tatsächliche PPTX-Datei, Übernahme der Bildoriginale in GitHub, grafische Umsetzung, Probezeitmessung mit den vier tatsächlichen Vortragenden. Alles folgt erst, wenn ihr die fertige Textfassung geprüft habt.
+Der aktuelle Vortrag umfasst 16 Hauptfolien und vier Reservefolien. Die Fragen aus Teil A eignen sich zum Üben und gehen teils über die Reservefolien hinaus. Die Redezeiten sind geschätzt.
 
 **Hinweis:** Diese Präsentation erfordert keine echten BVG-/Vermieter-/Behördenkontakte und keine echten Zahlungen.

@@ -1,17 +1,17 @@
 # Präsentation – PADEL RUSH BERLIN (inhaltlich vollständig)
 
 **Stand:** 10. November 2026 · **Projekt:** rein fiktives Schul-Businessprojekt · **Vortragende:** vier Personen.  
-**Schulvortrag:** [PowerPoint mit 25 Vortragsfolien und sechs Anhangsfolien](Padel-Rush-Berlin.pptx) und [vier ausformulierte Sprechtexte als Word-Datei](Padel-Rush-Berlin-Sprechtexte.docx). Die Texte sind auf etwa **3–5 Minuten je Person** ausgelegt und stehen auch in den Foliennotizen. Die ursprünglichen Manuskripte unten bilden die Langfassung.
+**Schulvortrag:** [PowerPoint mit 16 Vortragsfolien und vier Reservefolien](Padel-Rush-Berlin.pptx) und [vier ausformulierte Sprechtexte als Word-Datei](Padel-Rush-Berlin-Sprechtexte.docx). Die Texte sind auf etwa **3–4 Minuten je Person** ausgelegt und stehen auch in den Foliennotizen. Die ursprünglichen Manuskripte unten bilden die Langfassung.
 
 ## Gliederung des Schulvortrags
 
 | Person | Folien | Thema |
 |---|---:|---|
-| 1 | 1–5 | Einstieg, Gliederung, Padel und Berliner Markt |
-| 2 | 6–11 | Standort, Halle, Preise und Beispielrechnung zum Starter-Kurs |
-| 3 | 12–17 | Marketing, Betrieb, Elektroplanung und Investitionsbedarf |
-| 4 | 18–25 | Finanzierung, Auslastung, Umsatz, Auszahlungen, Startjahr, Vor- und Nachteile sowie Fazit |
-| Anhang | A1–A6 | Investition und Fixkosten, Eventmix, Angebotskalkulation, Szenarien, Auslastungsgrenze und Monatswerte des Startjahrs |
+| 1 | 1–4 | Idee, Gliederung, Zielgruppe und Markt |
+| 2 | 5–8 | Wunschstandort, Hallenmodell, Preise und Kundengewinnung |
+| 3 | 9–12 | Ablauf, Elektrotechnik, Team und Startfinanzierung |
+| 4 | 13–16 | Basismonat, Startreserve, Vorteile, Risiken und Fazit |
+| Anhang | A1–A4 | Kursbeispiel, Monatsrechnung, Szenarien und häufige Fragen |
 
 ## Unterlagen zur Langfassung
 
