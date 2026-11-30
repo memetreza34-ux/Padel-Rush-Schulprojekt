@@ -84,6 +84,6 @@ Die Halle müsste verfügbar und für den Sportbetrieb geeignet sein. Bezahlte P
 
 ## C. Abnahme-Status
 
-Der aktuelle Vortrag umfasst 16 Hauptfolien und vier Reservefolien. Die Fragen aus Teil A eignen sich zum Üben und gehen teils über die Reservefolien hinaus. Die Redezeiten sind geschätzt.
+Der aktuelle Vortrag umfasst 16 Folien und endet mit dem Fazit. Die Fragen aus Teil A dienen der Vorbereitung. Die Redezeiten sind geschätzt.
 
 **Hinweis:** Diese Präsentation erfordert keine echten BVG-/Vermieter-/Behördenkontakte und keine echten Zahlungen.
