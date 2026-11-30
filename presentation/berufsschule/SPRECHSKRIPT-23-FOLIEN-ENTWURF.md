@@ -1,103 +1,103 @@
-# PADEL RUSH BERLIN – Überarbeiteter Sprechtext
+# PADEL RUSH BERLIN – Sprechskript für vier Personen
 
-Zielzeit: rund 15 Minuten mit Folienwechseln und kurzen Pausen. Die Überschriften markieren den Folienwechsel. Die Absätze darunter könnt ihr wortwörtlich sprechen.
+Geplant sind etwa 13 bis 14 Minuten mit Folienwechseln. Die Fragen der Klasse kommen nach dem Vortrag. Gesprochen werden nur die Absätze unter den Folientiteln.
 
 ## Person 1 · Markt und Standort
 
 ### Folie 1 · PADEL RUSH BERLIN
 
-Hallo zusammen. Wir sind vier Elektroniker-Azubis. Für unser Schulprojekt haben wir einen Indoor-Padelclub in Nordberlin geplant. Wir wollten wissen: Welche Halle brauchen wir, wie würden wir sie technisch ausstatten, und kann sich der Betrieb rechnen? Den Club gibt es bisher nur auf dem Papier. Deshalb sprechen wir bei den Kosten, Preisen und Buchungen von Annahmen für unser Schulprojekt.
+Hallo zusammen. Wir sind vier Elektroniker-Azubis. Für unser Schulprojekt haben wir einen Padelclub in Nordberlin geplant. Uns hat interessiert, was man dafür braucht: von der Halle und der Beleuchtung bis zu der Frage, ob am Monatsende genug Geld übrig bleibt.
 
 ### Folie 2 · Gliederung
 
-Ich beginne mit dem Sport, dem Markt in Berlin und unserem Wunschstandort. Danach erklären wir, wie der Club laufen würde. Zum Schluss kommen die Elektroplanung, die Finanzrechnung und unser Fazit.
+Ich zeige euch zuerst, für wen der Club gedacht ist und wo er stehen könnte. Danach geht es um den Betrieb, die Elektrotechnik und die Kosten.
 
 ### Folie 3 · Clubkonzept
 
-Wir planen vier Spielfelder in einer Halle. So könnte man das ganze Jahr spielen. Bei uns könnte man einen Platz buchen, einen Einsteigerkurs machen oder bei einem offenen Match mitspielen.
+Wir stellen uns eine Halle mit vier Plätzen vor. Man kann einen Platz buchen, den Sport im Kurs ausprobieren oder sich einzeln für ein offenes Match anmelden. Spielen könnte man das ganze Jahr.
 
 ### Folie 4 · Wie funktioniert Padel?
 
-Padel spielt man meistens zwei gegen zwei. Der Platz ist 20 Meter lang und 10 Meter breit. Wenn der Ball auf der eigenen Seite aufspringt und danach von der Glaswand zurückkommt, darf man ihn weiterspielen. Für ein Doppel braucht man vier Leute. Wer keine eigene Gruppe hat, kann bei einem offenen Match Mitspieler finden.
+Padel spielt man zu viert, zwei gegen zwei. Das Spielfeld ist 20 Meter lang und 10 Meter breit. Wenn der Ball erst auf dem Boden aufspringt und dann von der Glaswand zurückkommt, darf man ihn noch spielen. Weil man zu viert spielt, sind offene Matches für Leute ohne eigene Gruppe interessant.
 
 ### Folie 5 · Wer würde bei uns spielen?
 
-Wir rechnen mit drei Zielgruppen. Erstens Freizeitgruppen, die nach Feierabend oder am Wochenende spielen. Zweitens Anfänger und Einzelspieler, die einen Einstieg suchen. Drittens Firmen und Vereine, die auch zu ruhigeren Zeiten Termine buchen könnten. Ob sie tatsächlich buchen würden, müssten wir mit konkreten Preisen und Zeiten testen.
+Wir wollen Freizeitgruppen erreichen, die nach Feierabend oder am Wochenende spielen. Für Anfänger gibt es einen betreuten Einstieg. Dazu kommen Firmen und Vereine, die auch mal tagsüber einen Termin buchen könnten. Das wäre für uns interessant, weil die Plätze dann auch außerhalb der Hauptzeit genutzt werden.
 
 ### Folie 6 · Berlin bekommt mehr Courts
 
-Laut Padelfinder hatte Berlin Ende Juni 2026 noch 80 Courts und Ende September 103 an 19 Standorten. In drei Monaten kamen also 23 Plätze dazu. Wir haben acht Berliner Anbieter verglichen. Das zeigt, dass das Angebot wächst. Wie viele Leute in Nordberlin bei uns buchen würden, lässt sich daraus noch nicht ablesen. Unter den Anbietern waren zum Beispiel PadelBros in Tegel und 4PADEL in Reinickendorf. Wer dort spielt, bucht deswegen noch nicht automatisch bei uns.
+Ende September 2026 hat Padelfinder in Berlin 103 Courts gezählt. Drei Monate vorher waren es 80. Wer Padel spielen will, hat also immer mehr Auswahl. Ob die Nachfrage in Nordberlin für unsere vier Plätze reicht, müssen wir noch herausfinden.
 
 ### Folie 7 · Wunschstandort Niederschönhausen
 
-Unser Wunschstandort ist der Betriebshof Niederschönhausen an der Dietzgenstraße 100. Links seht ihr den Betriebshof um 1914, in der Mitte die Hallenportale von 2022 und rechts unseren Entwurf für eine Padelhalle. Das Gelände steht unter Denkmalschutz, und die BVG hat eigene Pläne dafür. Die Sportnutzung ist also offen. Wir rechnen deshalb mit einer Modellhalle. Person 2 erklärt jetzt, wie der Club dort laufen würde.
+Unser Wunschstandort ist der Betriebshof Niederschönhausen in Pankow. Die beiden linken Bilder zeigen das Gelände früher und 2022. Rechts seht ihr einen Entwurf für die Padelhalle. Das Gelände steht unter Denkmalschutz, und die BVG hat eigene Pläne. Ob dort Sport erlaubt wäre, ist offen. Deshalb haben wir den Betrieb erst einmal für eine Modellhalle geplant.
 
 ## Person 2 · Angebot und Betrieb
 
 ### Folie 8 · Vom Schnuppern zur Stammgruppe
 
-Bei Rush Starter lernen Anfänger die Regeln und machen die ersten Schläge mit einem Trainer. Bei Rush Social kann man sich einzeln für ein Match anmelden. Wer ein festes Doppel hat, kann regelmäßig in der Rush League spielen. Dazu kommen Training über Rush Academy und betreute Termine für Firmen über Rush Business.
+Für den Einstieg gibt es Rush Starter. Da zeigt ein Trainer, wie das Spiel funktioniert. Bei Rush Social könnt ihr euch allein anmelden und mit anderen ein Doppel spielen. Wer regelmäßig spielen will, kann später in der Liga mitmachen. Für Firmen sind betreute Gruppentermine geplant.
 
 ### Folie 9 · Was kostet eine Runde?
 
-Ein Court kostet werktags bis siebzehn Uhr 28 Euro pro Stunde. Abends und am Wochenende sind es 40 Euro. Zu viert zahlt also jeder sieben oder zehn Euro. Beim Einsteigerkurs kostet der Termin 29 Euro pro Person, beim offenen Match 18 Euro. Das Firmenpaket kostet 599 Euro pro Gruppe. Bei den Preisen für die betreuten Angebote kommt es darauf an, wie viele Plätze wir tatsächlich besetzen. Ein Kurs blockiert den Court auch dann, wenn jemand absagt.
+Bei einer normalen Buchung zahlt die Gruppe für den ganzen Platz. Tagsüber rechnen wir mit 28 Euro pro Stunde, in der Hauptzeit mit 40 Euro. Zu viert sind das sieben oder zehn Euro pro Person. Kurse und Firmenevents haben eigene Preise. Die Beispiele stehen unten auf der Folie.
 
 ### Folie 10 · Vier Courts auf rund 1.600 m²
 
-Auf den vier Courts können 16 Personen gleichzeitig spielen. Die Plätze brauchen zusammen 800 Quadratmeter. Für Wege, Empfang, Lounge, Sanitär und Lager kommen weitere 800 hinzu. Insgesamt rechnen wir mit rund 1.600 Quadratmetern. Die freie Höhe muss laut Padel-Weltverband mindestens sechs Meter betragen. Für neue Anlagen empfiehlt er acht Meter. Vor einer Zusage würden wir die Halle vermessen. Dabei müssen wir auch darauf achten, ob Stützen, Träger oder Leuchten im Weg sind.
+Auf vier Courts können 16 Personen gleichzeitig spielen. Für die Plätze selbst brauchen wir zusammen 800 Quadratmeter. Mit Wegen, Umkleiden und Empfang rechnen wir insgesamt mit rund 1.600 Quadratmetern. Auch die Höhe muss stimmen: Über dem Spielfeld brauchen wir mindestens sechs Meter freien Raum.
 
 ### Folie 11 · Wie Gäste zu Stammkunden werden
 
-Gäste sollen uns über die lokale Suche, soziale Medien und Kooperationen finden. Im Kalender wählen sie einen freien Platz oder ein offenes Match. Vor Ort melden sie sich am Empfang und können Schläger ausleihen. Im Betrieb würden wir prüfen, wer wiederkommt und welche Zeiten frei bleiben. Für Werbung planen wir 550 Euro im Monat ein. Das ist in den Kosten bereits enthalten.
+Gäste sollen uns über die lokale Suche, soziale Medien oder Kooperationen finden. Im Kalender sehen sie, welche Plätze frei sind. Vor Ort können sie sich am Empfang melden und Schläger ausleihen. Im Betrieb würden wir uns anschauen, wie viele Gäste wiederkommen und wann die Plätze noch leer bleiben.
 
 ### Folie 12 · Vier Verantwortungsbereiche
 
-Person 1 kümmert sich um Markt und Standort. Ich übernehme Angebot, Marketing und Buchung. Person 3 plant die Elektrotechnik, Person 4 die Finanzen. Wir rechnen mit täglichen Öffnungszeiten von acht bis zweiundzwanzig Uhr und 4.500 Euro pro Monat für Grundpersonal. Zusätzlich würden wir als Gründer unbezahlt mitarbeiten. Bei 14 Stunden Öffnungszeit stellt sich die Frage, wann wir das Licht wirklich brauchen. Damit übergebe ich an Person 3.
+Wir haben die Aufgaben aufgeteilt: Markt und Standort, Angebot und Buchung, Elektroplanung und Finanzen. Im Schulmodell wäre die Halle täglich von acht bis zweiundzwanzig Uhr offen. Für den Betrieb ist das eine lange Zeit. Beim Licht stellt sich deshalb die Frage, ob wirklich alle Plätze den ganzen Tag beleuchtet werden müssen.
 
 ## Person 3 · Elektro und Umsetzung
 
 ### Folie 13 · Elektroplanung: Bestandsaufnahme
 
-Für die Elektroplanung prüfen wir zuerst die Halle. Wie viel Leistung steht am Anschluss zur Verfügung? Wie ist die Verteilung aufgebaut? Wo können Leitungen und Leuchten hin? Danach erfassen wir, was Strom braucht: Courtlicht, Lüftung, Empfang, Kühlung und IT. Dazu kommen Brandschutz und Fluchtwege. Mit diesen Angaben legt eine Elektrofachkraft Leitungen und Schutzmaßnahmen aus.
+Bevor wir die Elektrik planen, müssen wir wissen, was die Halle hergibt. Wir prüfen den Stromanschluss, die Verteilung und die Leitungswege. Dann erfassen wir die Verbraucher, zum Beispiel Courtlicht, Lüftung und Kühlung. Diese Angaben braucht die Elektrofachkraft, um die Anlage und ihre Schutzmaßnahmen auszulegen.
 
 ### Folie 14 · Courtlicht nach Bedarf steuern
 
-Jeder Court bekommt eine eigene Lichtzone. Die Buchung gibt vor, welcher Platz wann beleuchtet wird. Das Licht geht kurz vorher an und bleibt nach dem Spiel kurz an. Fällt das Buchungssystem aus, soll man es am Empfang von Hand schalten können. Die Sicherheitsbeleuchtung wird unabhängig davon geplant. Auf dem Court prüfen wir Helligkeit, Gleichmäßigkeit und Blendung.
+Jeder Platz bekommt eine eigene Lichtzone. Wenn jemand Court 2 bucht, schaltet die Steuerung das Licht für diesen Court ein. Es geht kurz vorher an und nach dem Spiel wieder aus. Am Empfang kann man es auch von Hand schalten. Die Sicherheitsbeleuchtung bleibt von der Buchung unabhängig.
 
 ### Folie 15 · Was kostet das Courtlicht?
 
-Acht Leuchten mit je 150 Watt ergeben 1,2 Kilowatt pro Court. Bei 756 beleuchteten Courtstunden sind das 907,2 Kilowattstunden oder rund 272 Euro im Monat. Wir rechnen dabei mit 30 Cent pro Kilowattstunde. Für den Vergleich rechnen wir mit 30 Tagen und 14 Öffnungsstunden pro Tag. Bei vier Courts sind das 1.680 Stunden, in denen theoretisch Licht laufen könnte. Wenn alle vier Courts während der gesamten Öffnungszeit leuchten, kommen wir auf 2.016 Kilowattstunden und rund 605 Euro. Der Unterschied liegt bei etwa 333 Euro. Vor- und Nachlauf, Lüftung und Nebenräume sind dabei nicht eingerechnet.
+Wir rechnen mit 1,2 Kilowatt Lichtleistung pro Court. Läuft das Licht nur während der belegten Stunden, kostet der Strom dafür im Modell rund 272 Euro pro Monat. Bei Licht während der gesamten Öffnungszeit wären es etwa 605 Euro. Das ist ein Vergleich für das Spiellicht. Lüftung und andere Verbraucher kommen separat dazu.
 
 ### Folie 16 · Prüfen, dokumentieren, übergeben
 
-Vor der Übergabe prüft eine Elektrofachkraft die Anlage. Erst besichtigt sie die Leitungen, Beschriftungen und Unterlagen. Dann testet sie die Lichtzonen und den Handbetrieb. Je nach Anlage misst sie zum Beispiel den Isolationswiderstand und prüft die Schutzleiter und die Abschaltbedingungen. Das Spielfeld wird separat an mehreren Stellen auf Helligkeit geprüft. Zur Übergabe gehören die Protokolle, die Verteilerunterlagen und eine Einweisung.
+Vor der Übergabe besichtigt die Elektrofachkraft die Anlage, testet die Funktionen und führt Messungen durch. Sie prüft zum Beispiel, ob der Handbetrieb funktioniert und ob die Schutzmaßnahmen wirksam sind. Die Lichtmessung auf dem Court machen wir gesondert. Bei der Übergabe bekommt der Betreiber die Prüfunterlagen und eine Einweisung.
 
 ### Folie 17 · Acht Monate im Schulmodell
 
-Für die Umsetzung rechnen wir im Schulmodell mit acht Monaten. In Monat eins und zwei prüfen wir Bedarf und Halle, in Monat drei und vier Nutzung und Finanzierung. Sind beide geklärt, folgen von Monat fünf bis sieben der Umbau und die Vorbereitung des Betriebs. Im achten Monat kommen Erstprüfung, Einweisung und Testbetrieb. Was das kostet, erklärt jetzt Person 4.
+Im Schulmodell rechnen wir mit acht Monaten. Erst prüfen wir den Standort. Dann klären wir Nutzung und Finanzierung. Danach käme der Umbau. Vor dem Testbetrieb muss die Anlage geprüft sein. Was wir für den Aufbau und die ersten Betriebsmonate brauchen, zeigt die Finanzrechnung.
 
 ## Person 4 · Finanzen und Entscheidung
 
 ### Folie 18 · 340.000 € für Aufbau und Start
 
-Für den Aufbau rechnen wir mit 290.000 Euro, davon 160.000 für die vier Courts. Dazu kommen 50.000 Euro Reserve für die Anlaufphase. Insgesamt brauchen wir 340.000 Euro. Wir planen mit 100.000 Euro Eigenkapital und 240.000 Euro Darlehen. Bei sieben Prozent Jahreszins und acht Jahren Laufzeit liegt die Rate bei rund 3.272 Euro. Im Monatsbudget setzen wir dafür 3.500 Euro an.
+Für den Aufbau setzen wir 290.000 Euro an. Dazu kommen 50.000 Euro Reserve für den Start. Wir brauchen also insgesamt 340.000 Euro. Davon wären 100.000 Euro unser eigenes Kapital. Den Rest müssten wir über einen Kredit finanzieren.
 
 ### Folie 19 · 756 belegte Courtstunden im Basismonat
 
-Vier Courts mal 14 Stunden mal 30 Tage ergeben 1.680 mögliche Courtstunden. Bei 45 Prozent Auslastung sind 756 Stunden belegt. Das sind die Stunden aus der Lichtrechnung. Davon entfallen 640 auf normale Buchungen. Bei durchschnittlich 34 Euro pro Stunde bringt das 21.760 Euro. Die 34 Euro ergeben sich aus einem einfachen Modell. Wir nehmen an, dass je die Hälfte der regulären Stunden zum Preis von 28 und von 40 Euro gebucht wird. Die übrigen 116 Stunden sind für Veranstaltungen vorgesehen und bringen rund 8.215 Euro. Insgesamt sind das 29.975 Euro brutto oder 25.189 Euro netto.
+Vier Plätze, 14 Stunden am Tag und 30 Tage ergeben zusammen 1.680 mögliche Courtstunden im Monat. Bei 45 Prozent Auslastung wären 756 davon belegt. Das sind dieselben Stunden wie in der Lichtrechnung. Ein Teil entfällt auf normale Buchungen, der Rest auf Veranstaltungen. Zusammen erwarten wir im Beispielmonat rund 25.200 Euro Nettoumsatz.
 
 ### Folie 20 · Was bleibt nach den Auszahlungen?
 
-Vom Nettoumsatz ziehen wir 3.315 Euro für Trainer, Material und ähnliche Kosten ab. Dann gehen 17.000 Euro Fixkosten und 3.500 Euro für die Finanzierung ab. Damit bleiben im Basismonat 1.374 Euro nach den geplanten Zahlungen. Für den Gewinn müsste man anders rechnen. Zum Beispiel zählt die Kredittilgung zwar als Auszahlung, aber sie ist kein Aufwand in der Gewinnrechnung. Abschreibungen, Steuern und mögliche Gründergehälter müssten für eine vollständige Gewinnrechnung noch berücksichtigt werden.
+Davon gehen die direkten Kosten, die laufenden Fixkosten und die Zahlung für den Kredit ab. Im Beispiel bleiben rund 1.400 Euro übrig. Das ist der Betrag nach den eingeplanten Zahlungen. Wie hoch der Gewinn wäre, müsste man extra berechnen.
 
 ### Folie 21 · Der Spielraum ist klein
 
-Bei 25 Prozent Auslastung fehlen im schwachen Szenario rund 9.222 Euro im Monat. Bei 45 Prozent bleiben 1.374 Euro übrig. Im starken Szenario mit 55 Prozent sind es rund 7.540 Euro. Die Szenarien unterscheiden sich auch bei Preisen und Veranstaltungen. Mit den Veranstaltungen aus dem Basisfall decken ungefähr 42 Prozent Auslastung die laufenden Zahlungen. Im Startjahr fehlen insgesamt rund 28.932 Euro. Am tiefsten Punkt bleiben von der Reserve noch rund 11.430 Euro. Das Startjahr fällt also schlechter aus als der einzelne Basismonat. Deshalb haben wir die Reserve von 50.000 Euro von Anfang an eingeplant.
+Hier sieht man, wie schnell das Ergebnis kippt. Bei 25 Prozent Auslastung fehlen im schwachen Szenario über 9.000 Euro im Monat. Im Basismodell müssen rund 42 Prozent der Stunden belegt sein, damit die geplanten Zahlungen gedeckt sind. Für das gesamte erste Jahr bleibt in unserer Rechnung ein Minus. Dafür ist die Reserve gedacht.
 
 ### Folie 22 · Unser Fazit
 
-Zwischen den angenommenen 45 Prozent und der Schwelle von rund 42 Prozent liegen nur drei Prozentpunkte. Deshalb würden wir den Club erst weiter prüfen. Wir brauchen eine geeignete Halle mit Nutzungsfreigabe. Außerdem müssen wir wissen, ob Gäste zu unseren Preisen buchen würden. Und wir brauchen eine geprüfte Elektroplanung mit verlässlichen Kosten.
+Wir würden das Konzept weiter prüfen. Vor einem Start brauchen wir eine Halle, die wir tatsächlich nutzen dürfen. Außerdem müssen wir wissen, ob genug Gäste zu unseren Preisen buchen würden. Erst mit einer geprüften Elektroplanung und belastbaren Kosten würden wir entscheiden, ob wir investieren.
 
 ### Folie 23 · Rückmeldung zum Konzept
 
-Welche Spielzeit würde euch passen? Würdet ihr eher einen Platz buchen, einen Einsteigerkurs machen oder bei einem offenen Match mitspielen? Die Kontaktdaten auf der Folie sind fiktiv. Danke fürs Zuhören. Welche Fragen habt ihr?
+Zum Schluss interessiert uns eure Einschätzung. Was würdet ihr eher buchen: einen Platz, einen Einsteigerkurs oder ein offenes Match? Danke fürs Zuhören. Welche Fragen habt ihr?
