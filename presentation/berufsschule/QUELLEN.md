@@ -24,3 +24,9 @@
 | 3, 23 | [Padel Open](bilder/padel-open.jpg) | NicolasDT, Turnieraufnahme vom 26.09.2025. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Padel_Open.jpg) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | 7 | [Betriebshof 1914](bilder/depot-1914.jpg) | Unbekannter Fotograf. *Elektrische Kraftbetriebe und Bahnen*, 12. Jg., Heft 17, 14.06.1914, S. 333. Gemeinfrei. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:1914_EKuB_Strassenbahnbetriebshof-Niederschoenhausen.jpg) |
 | 7 | [Hallenportale 2022](bilder/depot-portale.jpg) | Ubahnverleih, Aufnahme vom 31.12.2022. Verkleinert und im Deck zugeschnitten. [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Stra%C3%9Fenbahndepot_Niedersch%C3%B6nhausen_Portale.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
+
+## Bilder der finalen 23-Folien-Fassung
+
+- Folien 1 und 7 verwenden eine [KI-Konzeptvisualisierung](bilder/hall.jpg) zur Hallenidee.
+- Folien 3 und 23 verwenden die Turnieraufnahme von NicolasDT aus Wikimedia Commons, CC0 1.0. Die genaue Quelle steht in der Bildtabelle oben.
+- Folie 7 verwendet außerdem die beiden historischen bzw. dokumentarischen Betriebshofaufnahmen von 1914 und 2022. Quellen und Lizenzen stehen in der Bildtabelle oben.

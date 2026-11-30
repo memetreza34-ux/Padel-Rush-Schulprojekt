@@ -1,5 +1,13 @@
 # PADEL RUSH BERLIN · Berufsschulpräsentation
 
+![Titelfolie der finalen Berufsschulpräsentation](Titelfolie-FINAL.jpg)
+
+**[PowerPoint mit dem vereinbarten Sprechtext](PADEL-RUSH-BERLIN-FINAL.pptx)** · **[Alle 23 Folien ansehen (PDF)](PADEL-RUSH-BERLIN-FINAL.pdf)** · [Sprechskript](SPRECHSKRIPT-FINAL.md)
+
+Die Notizen enthalten den ausgewählten Vortragstext für vier Personen. Die Standortfotos zeigen die Aufnahmen von 1914 und 2022. Die Hallenidee ist als KI-Konzeptvisualisierung gekennzeichnet. [Fachquellen und Bildnachweise](QUELLEN.md)
+
+## Frühere Fassungen
+
 [Überarbeitete 23-Folien-PowerPoint](PADEL-RUSH-BERLIN-23-FOLIEN.pptx) · [Folienvorschau](PADEL-RUSH-BERLIN-23-FOLIEN.pdf) · [Passender Sprechtext](SPRECHTEXT-23-FOLIEN.md)
 
 ![Titelfolie der Berufsschulpräsentation](Titelfolie.jpg)
