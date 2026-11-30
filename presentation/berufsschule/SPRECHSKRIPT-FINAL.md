@@ -10,7 +10,7 @@ Hallo zusammen. Wir sind vier Elektroniker-Azubis. Für unser Schulprojekt haben
 
 ### Folie 02 · Gliederung
 
-Ich beginne mit dem Sport, dem Markt in Berlin und unserem Wunschstandort. Danach erklären wir, wie der Club laufen würde. Zum Schluss kommen die Elektroplanung, die Finanzrechnung und unser Fazit.
+Ich zeige zuerst, wie Padel geht, wer bei uns spielen könnte und warum wir uns das Depot angesehen haben. Danach kommen Angebote, Preise, Hallenfläche und die Frage, wie Buchung und KI den Betrieb unterstützen. Im Elektro-Teil zeigen wir Lichtsteuerung, Stromkosten, Prüfung und Zeitplan. Zum Schluss rechnen wir Investition, Umsatz und Kosten durch und sagen, wann sich der Club tragen könnte.
 
 ### Folie 03 · Vier Indoor-Courts für Nordberlin
 
@@ -18,7 +18,7 @@ Wir planen vier Spielfelder in einer Halle. So könnte man das ganze Jahr spiele
 
 ### Folie 04 · So funktioniert Padel
 
-Padel spielt man meistens zwei gegen zwei. Der Platz ist 20 Meter lang und 10 Meter breit. Wenn der Ball auf der eigenen Seite aufspringt und danach von der Glaswand zurückkommt, darf man ihn weiterspielen. Für ein Doppel braucht man vier Leute. Wer keine eigene Gruppe hat, kann bei einem offenen Match Mitspieler finden.
+Die Grundidee kennt ihr vom Tischtennis: Der Ball geht übers Netz auf die andere Seite. Beim Padel steht man dafür mit Schlägern auf einem 20 mal 10 Meter großen Platz und spielt zwei gegen zwei. Gezählt wird wie beim Tennis: 15, 30, 40. Der Unterschied sind die Glaswände. Springt der Ball auf unserer Seite zuerst auf dem Boden auf und kommt dann vom Glas zurück, dürfen wir weiterspielen. Wer noch keine vier Leute zusammenhat, kann bei einem offenen Match mitspielen.
 
 ### Folie 05 · Für wen ist der Club gedacht?
 
@@ -46,13 +46,13 @@ Ein Court kostet werktags bis siebzehn Uhr 28 Euro pro Stunde. Abends und am Woc
 
 Auf den vier Courts können 16 Personen gleichzeitig spielen. Die Plätze brauchen zusammen 800 Quadratmeter. Für Wege, Empfang, Lounge, Sanitär und Lager kommen weitere 800 hinzu. Insgesamt rechnen wir mit rund 1.600 Quadratmetern. Die freie Höhe muss laut Padel-Weltverband mindestens sechs Meter betragen. Für neue Anlagen empfiehlt er acht Meter. Vor einer Zusage würden wir die Halle vermessen. Dabei müssen wir auch darauf achten, ob Stützen, Träger oder Leuchten im Weg sind.
 
-### Folie 11 · Vom ersten Kontakt zur Wiederbuchung
+### Folie 11 · Buchung, Service und KI im Betrieb
 
-Gäste sollen uns über die lokale Suche, soziale Medien und Kooperationen finden. Im Kalender wählen sie einen freien Platz oder ein offenes Match. Vor Ort melden sie sich am Empfang und können Schläger ausleihen. Im Betrieb würden wir prüfen, wer wiederkommt und welche Zeiten frei bleiben. Für Werbung planen wir 550 Euro im Monat ein. Das ist in den Kosten bereits enthalten.
+Gäste finden uns über die lokale Suche, soziale Medien oder Kooperationen. Gebucht wird über den Online-Kalender. Dazu wollen wir KI aktiv einsetzen: Ein Assistent beantwortet häufige Fragen zu Preisen oder Öffnungszeiten, und eine Auswertung der Buchungen hilft uns, volle Zeiten für den Schichtplan zu erkennen. So soll das Team weniger Zeit mit Routinefragen verbringen. Sonderfälle bleiben beim Personal. Wie viel Zeit das spart, müssten wir im Betrieb testen.
 
 ### Folie 12 · Vier Verantwortungsbereiche
 
-Person 1 kümmert sich um Markt und Standort. Ich übernehme Angebot, Marketing und Buchung. Person 3 plant die Elektrotechnik, Person 4 die Finanzen. Wir rechnen mit täglichen Öffnungszeiten von acht bis zweiundzwanzig Uhr und 4.500 Euro pro Monat für Grundpersonal. Zusätzlich würden wir als Gründer unbezahlt mitarbeiten. Bei 14 Stunden Öffnungszeit stellt sich die Frage, wann wir das Licht wirklich brauchen. Damit übergebe ich an Person 3.
+Die Aufgaben sind aufgeteilt: Markt und Standort, Angebot und Buchung, Elektrotechnik und Finanzen. Im Modell ist die Halle von acht bis zweiundzwanzig Uhr geöffnet. Für Grundpersonal planen wir 4.500 Euro im Monat ein. Dazu kommt unsere unbezahlte Mitarbeit. Eine mögliche Entlastung durch KI haben wir dabei noch nicht eingerechnet. Bei 14 Stunden Öffnungszeit kommt außerdem die Frage auf, wann wir auf den einzelnen Plätzen Licht brauchen. Das erklärt jetzt Person 3.
 
 ## Person 3 · Elektro und Umsetzung
 
