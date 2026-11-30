@@ -1,5 +1,7 @@
 # PADEL RUSH BERLIN – GESAMTES VORTRAGSMANUSKRIPT (FOLIEN 1–21)
 
+> **Aktuelle Berufsschulfassung:** [PowerPoint, Folienvorschau und neuer Leitfaden für vier Elektroniker-Azubis](berufsschule/README.md). Der folgende Inhalt dokumentiert das ursprüngliche Manuskript.
+
 > **Erstellungsstand 10.11.2026.** Ein einziger Lesetext für die vier Vortragenden: **Folieninhalte, wörtliche Sprechertexte, Übergänge, Quellennachweise**. Rein fiktiver Schul-Businessplan, keine erteilte BVG-Nutzung und keine realen Geschäftszahlen. **Noch keine PowerPoint-Datei.**
 
 **Vortragsreihenfolge:** Person 1 (1–4) → Person 2 (5–9) → Person 3 (10–15) → Person 4 (16–21). [Leitfaden](00-gesamtuebersicht.md) · [Quellen](05-quellen-und-folienmaterial.md) · [Finanzanlage](../docs/15-finanzanlage-fuer-praesentation.md).

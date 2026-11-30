@@ -1,5 +1,7 @@
 # Präsentation – PADEL RUSH BERLIN (inhaltlich vollständig)
 
+> **Aktuelle Berufsschulfassung:** [PowerPoint, Folienvorschau und neuer Leitfaden für vier Elektroniker-Azubis](berufsschule/README.md). Der folgende Inhalt dokumentiert das ursprüngliche Manuskript.
+
 **Stand:** 10. November 2026 · **Projekt:** rein fiktives Schul-Businessprojekt · **Vortragende:** vier Personen.  
 **Status:** **Alle 21 Folien inhaltlich ausformuliert**, einschließlich sichtbarer Folieninhalte, wortgetreuer Sprechertexte, Übergänge und Quellen. **Keine PowerPoint-Datei erzeugt:** Gestaltung, reale Schülernamen, Bilddateien und Probedurchlauf erfolgen erst im nächsten Arbeitsschritt.
 

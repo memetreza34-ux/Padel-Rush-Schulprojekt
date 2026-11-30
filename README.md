@@ -4,6 +4,8 @@
 
 PADEL RUSH ist die Idee für einen modernen Padel- und Freizeitclub in Berlin: Courts, Training, Turniere, offene Matches, Firmenevents und eine kleine Lounge. Das GitHub-Repository ist die **zentrale Arbeitsablage** für Konzept, Quellen, Standort, Finanzplanung, Marketing, Website-Demo und Präsentation.
 
+**[Berufsschulpräsentation ansehen (PDF)](presentation/berufsschule/PADEL-RUSH-BERLIN.pdf)** · **[PowerPoint herunterladen](presentation/berufsschule/PADEL-RUSH-BERLIN.pptx)** · [Vier Sprecherrollen und Quellen](presentation/berufsschule/README.md)
+
 ## Schnellnavigation
 
 | Thema | Dokument |
@@ -48,9 +50,11 @@ Die Gründung und die Umnutzung des Betriebshofs sind **hypothetisch**. Wir erst
 4. **Finanzmodell und Vortragsinhalt ausgearbeitet:** Produktkalkulation, 12-Monats-Anlauf, Kreditanalyse und Szenarien. **340.000 €** fiktiver Kapitalbedarf einschließlich **50.000 € Reserve**; bei 45 % Auslastung ergibt sich eine **ca. +1.374 € vereinfachte Monatsbudgetdeckung**, aber ein **ca. −28.932 €** rechnerisches Startjahresergebnis nach Budget-Auszahlungen. **Das ist kein tatsächlicher Gewinn.** [Finanzanlage](docs/15-finanzanlage-fuer-praesentation.md).
 5. **Branding:** Logo und Visualisierungen liegen im Gespräch vor; Original-Bilddateien sind noch **nicht in diesem Repository**. Vor öffentlicher Nutzung Bildrechte und Namens-/Markenkonflikte prüfen.
 
-## Inhaltliche Fertigstellung der Präsentation
+## Präsentation für die Berufsschule
 
-**Alle 21 Folien und sämtliche Sprechertexte sind ausgearbeitet** und als [zusammenhängendes Vortragsmanuskript](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) gespeichert. **Noch nicht erstellt:** PowerPoint-Datei, endgültige Bildintegration, tatsächliche 20–25-Minuten-Sprechprobe. Nach nächster Rückmeldung folgt die PowerPoint-Gestaltung im vorhandenen PR-BERLIN-Branding.
+Die [Berufsschulfassung](presentation/berufsschule/README.md) enthält 21 Vortragsfolien und vier Reservefolien. Vier Elektroniker-Azubis übernehmen jeweils fünf Sprechfolien. Die PowerPoint enthält die Sprechertexte als Notizen. Im Fachteil werden Courtbeleuchtung, Steuerung, Energiebedarf und Erstprüfung mit dem Geschäftsmodell verknüpft.
+
+Das [ursprüngliche Vortragsmanuskript](presentation/PADEL-RUSH-PRAESENTATION-INHALT-KOMPLETT.md) dokumentiert die Vorarbeit. Für den aktuellen Folienablauf gilt der [Vortragsleitfaden der Berufsschulfassung](presentation/berufsschule/VORTRAGSLEITFADEN.md).
 
 ## Arbeitsregeln
 
