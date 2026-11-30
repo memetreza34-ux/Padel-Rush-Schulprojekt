@@ -55,6 +55,10 @@ Zuerst einen tatsächlich verfügbaren und geeigneten Standort und verlässliche
 **17. Wie geht es nach dem ersten Jahr weiter?**  
 Zuerst wiederkehrende Kunden und Auslastung stabilisieren, dann Gebühren, Personaleinsatz und Kostenstruktur überprüfen. Ein zusätzlicher Outdoor-Court wäre nur bei Nachfrage, Fläche und separatem Finanzbudget sinnvoll. **Keine realen Expansionszusagen.**
 
+**18. Unter welchen Bedingungen würden wir die Halle eröffnen?**
+
+Die Halle müsste verfügbar und für den Sportbetrieb geeignet sein. Bezahlte Probentermine und Wiederbuchungen würden zeigen, ob das Angebot angenommen wird. Auf Grundlage von Angeboten für Halle und Umbau, realistischen Personalkosten und einer konkreten Finanzierung würden wir neu rechnen. Die Reserve sollte auch schwächere Monate abdecken.
+
 ## B. Checkliste des ursprünglichen 21-Folien-Entwurfs
 
 - [ ] **21 Folien, in exakt der festgelegten Reihenfolge** und verteilt auf 4 Sprecher.
