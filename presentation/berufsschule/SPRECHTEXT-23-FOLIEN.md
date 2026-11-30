@@ -1,20 +1,20 @@
-# PADEL RUSH BERLIN – Sprechtext zu eurer 23-Folien-PowerPoint
+# PADEL RUSH BERLIN – Sprechtext
 
-Dieses Skript gehört zur Fassung mit „More than a game“ auf der Titelfolie, drei Bildern auf Folie 7 und „Wir brauchen euch!“ als letzter Folie. Die Überschriften dienen euch zur Orientierung. Den Absatz darunter könnt ihr direkt sprechen.
+Sprechtext zur überarbeiteten PowerPoint mit 23 Folien. Die Absätze stehen in derselben Reihenfolge in den PowerPoint-Notizen.
 
 ## Person 1 · Markt und Standort
 
 ### Folie 1 · PADEL RUSH BERLIN
 
-Hallo zusammen. Wir sind vier angehende Elektroniker und stellen euch heute unser Berufsschulprojekt vor: Padel Rush Berlin. Unsere Idee ist ein Indoor-Padelclub. Mit „More than a game“ meinen wir, dass man bei uns auch ohne eigene Spielgruppe einsteigen und Leute zum Spielen finden könnte.
+Wir stellen unseren Businessplan für einen Indoor-Padelclub in Nordberlin vor. Das Projekt ist fiktiv. Wir haben untersucht, welches Angebot denkbar wäre, welche Elektrotechnik die Halle braucht und wie sich der Betrieb finanzieren ließe.
 
 ### Folie 2 · Gliederung
 
-Wir haben den Vortrag in vier Teile aufgeteilt. Ich beginne mit Markt und Standort. Person 2 erklärt unser Angebot und den Betrieb. Person 3 zeigt, wie wir die Elektrotechnik der Halle planen würden. Person 4 stellt die Finanzierung vor und fasst zusammen, unter welchen Bedingungen wir starten würden.
+Der Vortrag hat vier Teile. Ich stelle Markt und Standort vor. Danach folgen Angebot und Betrieb, die Elektroplanung und zum Schluss die Finanzierung mit unserer Entscheidung.
 
-### Folie 3 · Vier Freunde. Ein freier Court.
+### Folie 3 · Clubkonzept
 
-Stellt euch vor, ihr wollt am Wochenende mit Freunden Sport machen, aber es regnet. In einer Padelhalle könntet ihr trotzdem spielen. Wer noch nie Padel gespielt hat, könnte mit einem Kurs einsteigen. Wer keine eigene Gruppe hat, könnte bei einem offenen Match mitmachen. Damit der Betrieb funktioniert, gehört für uns auch die Hallentechnik zum Konzept.
+Das Konzept sieht vier Indoor-Courts in Nordberlin vor. Neben der Platzbuchung planen wir Kurse für Einsteiger und offene Matches für Gäste ohne eigene Spielgruppe. In der Halle wäre der Betrieb ganzjährig möglich.
 
 ### Folie 4 · Wie funktioniert Padel?
 
@@ -28,9 +28,9 @@ Wir wollen drei Gruppen erreichen. Freizeitgruppen können nach Feierabend oder 
 
 Ende Juni 2026 waren es in Berlin 80 Courts, Ende September 103. Das sind 23 mehr. Die 103 Courts verteilen sich laut Padelfinder auf 19 Standorte. Wir haben acht Berliner Anbieter verglichen. Die Zahlen zeigen, dass das Angebot wächst und es schon Konkurrenz gibt. Ob genug Leute bei uns buchen würden, lässt sich daraus noch nicht ableiten.
 
-### Folie 7 · Ein Depot als Standortvision
+### Folie 7 · Wunschstandort Niederschönhausen
 
-Unser Wunschstandort ist der Betriebshof Niederschönhausen an der Dietzgenstraße 100 in Pankow. Links seht ihr den Betriebshof um 1914. In der Mitte sind die Hallenportale von 2022. Rechts ist unsere Visualisierung einer möglichen Padelhalle. Das Gelände steht unter Denkmalschutz, und dort gibt es Planungen der BVG. Eine Zusage zur Nutzung für Padel haben wir noch nicht. Person 2 zeigt euch jetzt, wie unser Club funktionieren würde.
+Der Betriebshof Niederschönhausen an der Dietzgenstraße 100 ist unser Wunschstandort. Links ist der historische Betriebshof, mittig sind die Hallenportale von 2022 zu sehen. Rechts zeigt eine Visualisierung, wie eine Padelhalle aussehen könnte. Wegen des Denkmalschutzes und der BVG-Planungen ist eine Sportnutzung offen. Für die weitere Planung betrachten wir deshalb ein Hallenmodell.
 
 ## Person 2 · Angebot und Betrieb
 
@@ -40,7 +40,7 @@ Bei Rush Starter probiert man Padel betreut aus und lernt die Regeln und erste B
 
 ### Folie 9 · Was kostet eine Runde?
 
-In der Nebenzeit kostet ein Court 28 Euro pro Stunde, in der Hauptzeit 40 Euro. Wenn ihr euch den Platz zu viert teilt, zahlt jeder sieben beziehungsweise zehn Euro. Für die betreuten Angebote rechnen wir pro Person: 29 Euro für Starter und 18 Euro für ein Social Match. Das Firmenpaket kostet 599 Euro pro Gruppe. Das sind unsere Preise im Schulmodell.
+In der Nebenzeit kostet ein Court 28 Euro pro Stunde, in der Hauptzeit 40 Euro. Bei vier Personen entspricht das sieben beziehungsweise zehn Euro pro Person. Für die betreuten Angebote rechnen wir pro Person: 29 Euro für Starter und 18 Euro für ein Social Match. Das Firmenpaket kostet 599 Euro pro Gruppe. Das sind unsere Preise im Schulmodell.
 
 ### Folie 10 · Vier Courts auf rund 1.600 m²
 
@@ -52,13 +52,13 @@ Wir planen vier Courts. Darauf können 16 Personen gleichzeitig spielen. Für di
 
 ### Folie 12 · Vier Verantwortungsbereiche
 
-Person 1 kümmert sich um Markt und Standort. Ich kümmere mich um Angebot, Marketing und Buchung. Person 3 übernimmt das Elektrokonzept, Person 4 die Finanzen. Der Club wäre im Modell täglich von acht bis zweiundzwanzig Uhr geöffnet. Für Grundpersonal setzen wir 4.500 Euro im Monat an. Das funktioniert in der Rechnung nur mit zusätzlicher unbezahlter Mitarbeit von uns Gründern. Jetzt geht es um die technische Planung.
+Person 1 kümmert sich um Markt und Standort. Ich kümmere mich um Angebot, Marketing und Buchung. Person 3 übernimmt das Elektrokonzept, Person 4 die Finanzen. Der Club wäre im Modell täglich von acht bis zweiundzwanzig Uhr geöffnet. Für Grundpersonal setzen wir 4.500 Euro im Monat an. Zusätzlich setzt das Modell unbezahlte Mitarbeit des Gründerteams voraus. Jetzt geht es um die technische Planung.
 
 ## Person 3 · Elektro und Umsetzung
 
-### Folie 13 · Was braucht die Halle elektrisch?
+### Folie 13 · Elektroplanung: Bestandsaufnahme
 
-Zuerst prüfen wir den Bestand: Anschlussleistung, Verteilung, verfügbare Höhe und Leitungswege. Danach erfassen wir die Verbraucher. Dazu gehören Courtlicht, Lüftung, Empfang, Kühlung und IT. Außerdem stimmen wir Brandschutz, Fluchtwege und die getrennten Lichtzonen ab. Anhand der Bestandsdaten kann eine Elektrofachkraft Leitungen und Schutzmaßnahmen auslegen.
+Die Elektroplanung beginnt mit Anschlussleistung, Verteilung, verfügbarer Höhe und Leitungswegen. Danach erfassen wir die Verbraucher: Courtlicht, Lüftung, Empfang, Kühlung und IT. Auch Brandschutz, Fluchtwege und die getrennten Lichtzonen müssen berücksichtigt werden. Die Bestandsdaten bilden die Grundlage für die Auslegung der Leitungen und Schutzmaßnahmen durch die Elektrofachkraft.
 
 ### Folie 14 · Courtlicht nach Bedarf steuern
 
@@ -88,7 +88,7 @@ Vier Courts mal 14 Stunden pro Tag mal 30 Tage ergeben 1.680 mögliche Courtstun
 
 ### Folie 20 · Was bleibt nach den Auszahlungen?
 
-Von den 25.189 Euro Nettoumsatz ziehen wir 3.315 Euro direkte Kosten ab, etwa für Trainer, Material und Gebühren. Dann gehen 17.000 Euro für laufende Fixkosten und 3.500 Euro für den Kapitaldienst ab. Übrig bleiben 1.374 Euro im Monatsbudget. Für eine Gewinnrechnung müssten wir unter anderem Gründergehälter, Steuern und Abschreibungen berücksichtigen.
+Vom Nettoumsatz von 25.189 Euro gehen 3.315 Euro direkte Kosten, 17.000 Euro Fixkosten und 3.500 Euro Kapitaldienst ab. Damit bleiben im Modellmonat 1.374 Euro. Das ist der Rest nach den geplanten Zahlungen. Eine Gewinnrechnung behandelt die Tilgung anders und müsste auch Abschreibungen, Steuern und Gründergehälter berücksichtigen.
 
 ### Folie 21 · Der Spielraum ist klein
 
@@ -96,8 +96,8 @@ Bei 25 Prozent Auslastung landen wir im schwachen Szenario bei rund 9.222 Euro M
 
 ### Folie 22 · Unser Fazit
 
-Wir wollen das Clubkonzept weiter prüfen. Im Basismonat bleiben bei 45 Prozent Auslastung 1.374 Euro. Die Budgetschwelle liegt schon bei rund 42 Prozent. Deshalb müssen wir zuerst eine geeignete Halle vermessen und die Nutzung klären. Danach wollen wir Nachfrage und Zahlungsbereitschaft testen und die Elektroplanung und Kosten prüfen lassen.
+Wir empfehlen, das Konzept weiter zu prüfen. Zwischen den angenommenen 45 Prozent Auslastung und der Budgetschwelle von rund 42 Prozent liegen nur etwa drei Prozentpunkte. Vor einer Entscheidung müssen wir die Halle vermessen und die Nutzung klären, Nachfrage und Zahlungsbereitschaft prüfen und die Elektroplanung sowie die Kosten bewerten lassen.
 
-### Folie 23 · Wir brauchen euch!
+### Folie 23 · Rückmeldung zum Konzept
 
-So könnte unsere Website aussehen. Jetzt interessiert uns eure Meinung: Würdet ihr mitspielen? Welche Zeiten würden euch passen, welchen Preis würdet ihr zahlen und welches Angebot würdet ihr ausprobieren? Sagt uns das gern direkt hier im Raum. Die Telefonnummer, die E-Mail-Adresse und die Website auf der Folie sind fiktiv. Danke fürs Zuhören. Welche Fragen habt ihr?
+Uns interessiert eure Einschätzung zur Nachfrage. Welche Spielzeit und welches Angebot wären für euch interessant? Die Kontaktdaten gehören zum fiktiven Website-Entwurf. Vielen Dank. Wir beantworten jetzt gern eure Fragen.

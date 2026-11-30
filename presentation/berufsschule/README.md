@@ -1,5 +1,7 @@
 # PADEL RUSH BERLIN · Berufsschulpräsentation
 
+[Überarbeitete 23-Folien-PowerPoint](PADEL-RUSH-BERLIN-23-FOLIEN.pptx) · [Folienvorschau](PADEL-RUSH-BERLIN-23-FOLIEN.pdf) · [Passender Sprechtext](SPRECHTEXT-23-FOLIEN.md)
+
 ![Titelfolie der Berufsschulpräsentation](Titelfolie.jpg)
 
 **[Alle Folien im Browser ansehen (PDF)](PADEL-RUSH-BERLIN.pdf)** · **[PowerPoint mit Sprechernotizen](PADEL-RUSH-BERLIN.pptx)**
